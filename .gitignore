@@ -1,0 +1,24 @@
+# Compiled files
+*.class
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+application-local.properties
+application-dev.properties
+.env
+
+# OS
+.DS_Store
+Thumbs.db
